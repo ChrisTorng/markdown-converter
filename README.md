@@ -1,5 +1,9 @@
 # Markdown Converter
 
+![Project preview](docs/project-preview.webp)
+
+Actual command output with synthetic Markdown sample.
+
 Batch and single-file conversion tools based on [MarkItDown](https://github.com/microsoft/markitdown) and [pangu.py](https://github.com/vinta/pangu.py). UTF-8, directory structure preserved.
 
 ```sh
